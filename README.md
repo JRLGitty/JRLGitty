@@ -55,8 +55,8 @@ I am a Datamatiker Online student at UCL Erhvervsakademi og Professionshøjskole
 <summary style="font-weight:bold; cursor:pointer;">My academic background</summary>
 
 **UCL Erhvervsakademi og Professionshøjskole** — Datamatiker Online (current)  
-**Copenhagen Business Academy** — Lyngby, Denmark (2015-2017)  
-Bachelors in Service, Hospitality and Tourism  
+
+**Copenhagen Business Academy** — Lyngby, Denmark (2015-2017)  Bachelors in Service, Hospitality and Tourism  
 - Methodology, Service Industry, Organizational Development, Business Development, Service Economics, Communication  
 - Electives: Tourism / Hospitality Management, Experiential Development  
 - Thesis: Establishment of “The Plug” — concept development, budgeting, strategy
